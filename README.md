@@ -1,6 +1,6 @@
 <h1 align="center">Alejandro Zambrano</h1>
 
-<h3 align="center">Estudiante en la ULEAM – Extensión Chone · Desarrollador de software</h3>
+<h3 align="center">Estudiante en la ULEAM – Extensión Chone · Desarrollador de software y futuro ingeniero en TI</h3>
 
 <p align="center">
   Desarrollador y mantenedor de <a href="https://manabizate-mz.com">Manabizate-mz</a> y de <a href="https://celulares-j14.com">J14 Celulares</a>.
@@ -51,15 +51,19 @@
 <tr>
 <td width="150"><b>Infraestructura</b></td>
 <td>
-<img src="https://img.shields.io/badge/Cloudflare-9A6B00?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Vercel-9A6B00?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Git-9A6B00?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-9A6B00?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-9A6B00?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Cloudflare-9A6B00?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Vercel-9A6B00?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/AWS_Amplify-9A6B00?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAADAAAAAkCAYAAADPRbkKAAAACXBIWXMAAC4jAAAuIwF4pT92AAADIklEQVRYhdWZbWhOYRjHDzPvExMmL4m8RBqJElokRfi0%2BUBYikUpLy1lpIUWaZEvo%2FmwNR%2BWrCyikVak1EReQkSWkfeXmPf9dOfE9Zzu69456zx7Hv86H3ae331f%2F%2Bs857nv677meTELGAY8A95arv3e%2FyBgD3b9ACZ56S6gN9CsJHHeS0cBc4A%2B4u%2BV6FrkpZOA7sB9oFTc6wJcVhJ4APTw0kVAsW%2BsFRgl7k8DfilJbPHSQcBg4L0wVhv4vFpJ4AOQkzrn%2FwxWWszlic9zfLM2HUm1%2BanAT4ux60CG4EqUBH6Z1yyVCcxD11rB9QQeKVxjyhLwzdUpxl4A%2FQWX70i2IJUJjAa%2BKMYOBNgGhWs2m19nmi4IvONlirFvwDjB5Sq%2FGaMdnWXeFGufgCJxry%2FQgl2nA%2BMrFK4VGNkZCRz3A74BssX9QnQtFFy2P9ammmSbnwm0iYDlgdLhqmLsLpAp2M0K1wbMTpb5rhaDCeWxJUGpTYLrBtxWuGsmVjISWKMEbAhwNQr3DhgkuPnoKozbfBbwXAn20mxUgh3u%2F8htqgjMe0bhzIkuK84E9jme1joLv1NhzRKaK7jxwHeFLYvL%2FBjgqxIkoeYRY3oBj5Uxl8wPXrDljj1kbBwJnHI8%2FTzHuGWOcfmC6%2Bd4PeuSWazVhhjfGKZ0AIoccRZ01HwGcFOZNOHk5ZhjiqN0KAks0U0Kd8csux1JYKPjqZRGmOeoMsdnWToAsxx7yIao5gcAr5XJnsruQ8gjp9kDbKoOsCcUzpQeA6MkcNjx9JdHehp%2F5tsapnQARvjfjE2Hwgab6Fibr8glMEICmcA9Zc4mWToAuxXOlC2TwwQ75zi%2FzohqXsy7GF2rA129Jwp3ob0gSx1BLvp9nqiX3LTOKnO3mDNFyK7ekva6a3FrhYgxwfF67g2U5mbHtumhtasHbCM5Sli1gINhSgfcXb3i9rprcWtXYIl%2BpXAnA76qFO4jMFSCx0iuEs67wPowpQMwxNHVq5TdNe2rilNVgTLlhsIllA7AdoUznqcboF75d1Dcl9nZ%2F67jwFwHu0pwpqt3S%2BHqfwMHdW1qumWDNwAAAABJRU5ErkJggg%3D%3D&logoColor=white" alt="AWS Amplify"> <img src="https://img.shields.io/badge/Git-9A6B00?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-9A6B00?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-9A6B00?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
 </td>
 </tr>
 </table>
 
+### Colaboración open source
+
+Actualmente mi mayor proyecto open source en el que estoy colaborando es **[ayudaecuador-online](https://github.com/vikingux/ayudaecuador-online)**, un centro táctico de emergencia con integración abierta y operación agéntica.
+
 ### Proyectos públicos
 
 - **[Controlithos](https://github.com/Alejandro-ZetaZeta/Controlithos):** monitor autoalojado de servidores Linux con API en Go, colector en Python y aplicación Android en Kotlin.
-- **[AB1-SaaS-Uleam](https://github.com/Alejandro-ZetaZeta/AB1-SaaS-Uleam):** propuesta de automatización de documentos para las secretarías de las coordinaciones de la ULEAM Extensión Chone.
+- **[UniSecretarias](https://github.com/Alejandro-ZetaZeta/UniSecretarias):** propuesta de automatización de documentos para las secretarías de las coordinaciones de la ULEAM Extensión Chone.
 - **[Rustikoh](https://github.com/Alejandro-ZetaZeta/Rustikoh):** emulador de terminal de escritorio desarrollado en Rust con egui.
 
 ### Contacto
