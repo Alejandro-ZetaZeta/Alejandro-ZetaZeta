@@ -58,7 +58,7 @@
 
 ### Colaboración open source
 
-Actualmente mi mayor proyecto open source en el que estoy colaborando es **[ayudaecuador-online](https://github.com/vikingux/ayudaecuador-online)**, un centro táctico de emergencia con integración abierta y operación agéntica.
+Actualmente el mayor proyecto open source en el que estoy colaborando es **[ayudaecuador-online](https://github.com/vikingux/ayudaecuador-online)**, un centro táctico de emergencia con integración abierta y operación agéntica.
 
 ### Proyectos públicos
 
